@@ -4,7 +4,7 @@ import reportWebVitals from './reportWebVitals';
 import DialogProvider from './components/dialogs/DialogProvider';
 import SessionProvider from './components/common/session/SessionProvider';
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement);
 root.render(
   // <React.StrictMode>
     <DialogProvider>
